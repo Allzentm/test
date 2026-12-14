@@ -4,3 +4,9 @@ Calm down
 Keep up
 Turn on
 Set up
+<<<<<<< HEAD
+=======
+Wake up
+Walk out
+
+>>>>>>> add-list-w-words
